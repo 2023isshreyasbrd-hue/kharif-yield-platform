@@ -1,0 +1,220 @@
+{
+    "overall": {
+        "Ridge": {
+            "RMSE": 3.3282,
+            "MAE": 1.5718,
+            "R2": 0.9643,
+            "best_params": {
+                "regressor__alpha": 0.1
+            }
+        },
+        "Lasso": {
+            "RMSE": 3.3378,
+            "MAE": 1.5444,
+            "R2": 0.9641,
+            "best_params": {
+                "regressor__alpha": 0.01
+            }
+        },
+        "ElasticNet": {
+            "RMSE": 3.3487,
+            "MAE": 1.7152,
+            "R2": 0.9638,
+            "best_params": {
+                "regressor__alpha": 0.01,
+                "regressor__l1_ratio": 0.8
+            }
+        }
+    },
+    "crop_wise": {
+        "Ridge": {
+            "Moong": {
+                "RMSE": 0.907,
+                "MAE": 0.7678,
+                "R2": -8.7946
+            },
+            "Maize": {
+                "RMSE": 0.9451,
+                "MAE": 0.7653,
+                "R2": -11.7201
+            },
+            "Soybean": {
+                "RMSE": 1.0386,
+                "MAE": 0.804,
+                "R2": -12.1954
+            },
+            "Tur": {
+                "RMSE": 1.1467,
+                "MAE": 0.8936,
+                "R2": -17.336
+            },
+            "Urad": {
+                "RMSE": 0.9566,
+                "MAE": 0.7667,
+                "R2": -14.8392
+            },
+            "Bajra": {
+                "RMSE": 0.9932,
+                "MAE": 0.7508,
+                "R2": -13.063
+            },
+            "Jowar": {
+                "RMSE": 0.9823,
+                "MAE": 0.7871,
+                "R2": -14.2786
+            },
+            "Rice": {
+                "RMSE": 1.7766,
+                "MAE": 1.3187,
+                "R2": -6.2211
+            },
+            "Groundnut": {
+                "RMSE": 0.9985,
+                "MAE": 0.7994,
+                "R2": -19.0628
+            },
+            "Cotton": {
+                "RMSE": 1.2431,
+                "MAE": 0.9469,
+                "R2": -9.0984
+            },
+            "Sugarcane": {
+                "RMSE": 10.5038,
+                "MAE": 8.7906,
+                "R2": 0.3778
+            }
+        },
+        "Lasso": {
+            "Moong": {
+                "RMSE": 0.8063,
+                "MAE": 0.664,
+                "R2": -6.7393
+            },
+            "Maize": {
+                "RMSE": 0.9179,
+                "MAE": 0.7576,
+                "R2": -10.9992
+            },
+            "Soybean": {
+                "RMSE": 0.9867,
+                "MAE": 0.7724,
+                "R2": -10.9086
+            },
+            "Tur": {
+                "RMSE": 1.0818,
+                "MAE": 0.8537,
+                "R2": -15.3179
+            },
+            "Urad": {
+                "RMSE": 0.9071,
+                "MAE": 0.7312,
+                "R2": -13.244
+            },
+            "Bajra": {
+                "RMSE": 0.9338,
+                "MAE": 0.7236,
+                "R2": -11.4312
+            },
+            "Jowar": {
+                "RMSE": 0.9082,
+                "MAE": 0.7288,
+                "R2": -12.0589
+            },
+            "Rice": {
+                "RMSE": 1.7783,
+                "MAE": 1.3087,
+                "R2": -6.2353
+            },
+            "Groundnut": {
+                "RMSE": 0.9321,
+                "MAE": 0.7233,
+                "R2": -16.4851
+            },
+            "Cotton": {
+                "RMSE": 1.2758,
+                "MAE": 0.9752,
+                "R2": -9.6371
+            },
+            "Sugarcane": {
+                "RMSE": 10.5793,
+                "MAE": 8.8506,
+                "R2": 0.3688
+            }
+        },
+        "ElasticNet": {
+            "Moong": {
+                "RMSE": 1.0184,
+                "MAE": 0.8383,
+                "R2": -11.3477
+            },
+            "Maize": {
+                "RMSE": 1.163,
+                "MAE": 0.9493,
+                "R2": -18.2628
+            },
+            "Soybean": {
+                "RMSE": 1.2292,
+                "MAE": 0.9571,
+                "R2": -17.4842
+            },
+            "Tur": {
+                "RMSE": 1.379,
+                "MAE": 1.0716,
+                "R2": -25.5136
+            },
+            "Urad": {
+                "RMSE": 1.1521,
+                "MAE": 0.9299,
+                "R2": -21.9766
+            },
+            "Bajra": {
+                "RMSE": 1.1605,
+                "MAE": 0.8706,
+                "R2": -18.2006
+            },
+            "Jowar": {
+                "RMSE": 1.1379,
+                "MAE": 0.9094,
+                "R2": -19.4998
+            },
+            "Rice": {
+                "RMSE": 2.2165,
+                "MAE": 1.6331,
+                "R2": -10.2398
+            },
+            "Groundnut": {
+                "RMSE": 1.1653,
+                "MAE": 0.9243,
+                "R2": -26.3276
+            },
+            "Cotton": {
+                "RMSE": 1.5726,
+                "MAE": 1.2141,
+                "R2": -15.1614
+            },
+            "Sugarcane": {
+                "RMSE": 10.2954,
+                "MAE": 8.673,
+                "R2": 0.4022
+            }
+        }
+    },
+    "best_model": "Ridge",
+    "feature_importance": {
+        "Crop_Sugarcane": 45.8658,
+        "Crop_Rice": 6.0009,
+        "Crop_Cotton": 4.6858,
+        "Crop_Groundnut": 4.4861,
+        "Crop_Moong": 4.4536,
+        "Crop_Maize": 4.4526,
+        "Crop_Jowar": 4.4192,
+        "Crop_Soybean": 4.377,
+        "Crop_Urad": 4.344,
+        "Crop_Tur": 4.3255,
+        "Crop_Bajra": 4.321,
+        "Rainfall": 2.2151,
+        "Historical_Production": 1.8589,
+        "District_Nagpur": 0.8811,
+        "District_Aurangabad": 0.5418
+    }
+}

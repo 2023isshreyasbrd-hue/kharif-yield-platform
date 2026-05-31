@@ -1,0 +1,12 @@
+node_modules/
+.env
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.pytest_cache/
